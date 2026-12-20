@@ -8,9 +8,9 @@ A door that opens when it recognizes your face or your RFID card. Built with two
 
 ## Demo
 
-![Nine moments from the demo video: the door controller, the Raspberry Pi 4, the Pi camera, a known face recognized, the servo moving, an RFID card at the reader, the owner adding a person in the app, an unknown face refused, and the email sent to the owner](docs/images/demo-grid.jpg)
+[![Nine moments from the demo video: the door controller, the Raspberry Pi 4, the Pi camera, a known face recognized, the servo moving, an RFID card at the reader, the owner adding a person in the app, an unknown face refused, and the email sent to the owner](docs/images/demo-grid.jpg)](https://drive.google.com/file/d/1ybhKiYbbFaUCrv4r4WYznYII8UweThZn/view?usp=sharing)
 
-*Nine moments from our 2023 demo video. Faces are blurred.*
+**[Watch the full demo video](https://drive.google.com/file/d/1ybhKiYbbFaUCrv4r4WYznYII8UweThZn/view?usp=sharing)** (3 min 24 s, in French). Faces and private details are hidden.
 
 ## What it does
 
