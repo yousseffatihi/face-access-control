@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1127 1010" width="1127" height="1010" font-family="Arial,'Liberation Sans',Helvetica,sans-serif" role="img"><title>Administration window of the owner's app, with sample data</title>
+<defs><clipPath id="w"><rect width="1127" height="1010" rx="10"/></clipPath><clipPath id="f"><rect x="674" y="764" width="216" height="240"/></clipPath></defs>
+<g clip-path="url(#w)"><rect width="1127" height="1010" fill="#f0f0f0"/><rect width="1127" height="40" fill="#fbf3ee"/>
+<path d="M17 29C17 20 20 13 27 11C28 18 24 25 17 29Z" fill="#3b76b5" stroke="#1e3a5f"/>
+<text x="38" y="26" font-size="15" fill="#111">Administration</text>
+<g stroke="#111" stroke-width="1.3" fill="none"><path d="M974 20.500H986M1091 15L1103 27M1103 15L1091 27"/><rect x="1033" y="15" width="10" height="10" rx="1.500"/></g>
+<path d="M477 250C477 225 500 217 536 205H592C628 217 651 225 651 250C651 268 610 274 564 274S477 268 477 250Z" fill="#b1b2b4"/>
+<path d="M541 180H587V208L564 232L541 208Z" fill="#d9dadc"/><path d="M536 205L564 232L546 246L528 216ZM592 205L564 232L582 246L600 216Z" fill="#c6c7c9" stroke="#8a8b8d"/>
+<path d="M557 232H571L568 243L574 274H554L560 243Z" fill="#6d6e70"/>
+<ellipse cx="516" cy="134" rx="6" ry="13" fill="#cfd0d2"/><ellipse cx="612" cy="134" rx="6" ry="13" fill="#cfd0d2"/>
+<path d="M518 105C518 78 610 78 610 105V142C610 172 584 198 564 198S518 172 518 142Z" fill="#dcdddf"/>
+<path d="M516 138C512 92 520 62 564 62S616 92 612 138C608 122 606 108 598 98C580 99 566 94 556 86C550 97 538 101 530 102C522 112 520 124 516 138Z" fill="#87888a"/>
+<g fill="none" stroke="#1f7fb8" stroke-width="1.300" stroke-dasharray="2 2"><path d="M564 98L538 106L526 130L529 160L548 186L564 195L580 186L599 160L602 130L590 106ZM538 106L552 130L526 130L544 140L529 160L550 168L548 186L564 178L580 186L578 168L599 160L584 140L602 130L576 130L590 106M564 98L552 130L564 154L576 130ZM544 140L552 130M584 140L576 130M550 168L564 154L578 168ZM544 140L550 168M584 140L578 168"/></g>
+<g fill="none" stroke="#1f7fb8" stroke-width="4"><path d="M496 96V74Q496 63 507 63H529M600 63H622Q633 63 633 74V96M633 166V188Q633 199 622 199H600M529 199H507Q496 199 496 188V166"/></g>
+<rect x="421" y="329" width="287" height="48" fill="#3498db"/><path d="M421 377H708V329" fill="none" stroke="#222" stroke-width="2"/><text x="564.5" y="361.0" font-size="23" fill="#fff" text-anchor="middle">Check Person</text>
+<rect x="421" y="403" width="287" height="48" fill="#2ecc71"/><path d="M421 451H708V403" fill="none" stroke="#222" stroke-width="2"/><text x="564.5" y="435.0" font-size="23" fill="#fff" text-anchor="middle">Add Person</text>
+<rect x="445" y="479" width="238" height="33" fill="#f0f0f0"/><path d="M445 512H683V479" fill="none" stroke="#777" stroke-width="2"/><text x="546" y="501" font-size="15" text-anchor="middle" fill="#111">Successful Entries</text><rect x="655" y="492" width="18" height="6" fill="#f0f0f0" stroke="#888"/>
+<rect x="490" y="540" width="149" height="48" fill="#f39c12"/><path d="M490 588H639V540" fill="none" stroke="#222" stroke-width="2"/><text x="564.5" y="572.0" font-size="23" fill="#fff" text-anchor="middle">List Logs</text>
+<rect x="427.500" y="601.500" width="273" height="33" fill="#fff" stroke="#8a8a8a"/><text x="440" y="624" font-size="15" fill="#111">2023-07-16</text><path d="M684 616L689 621L694 616" fill="none" stroke="#555" stroke-width="1.300"/>
+<rect x="421" y="647" width="287" height="48" fill="#f39c12"/><path d="M421 695H708V647" fill="none" stroke="#222" stroke-width="2"/><text x="564.5" y="679.0" font-size="23" fill="#fff" text-anchor="middle">Search</text>
+<rect x="14.500" y="732.500" width="1099" height="264" fill="#fff" stroke="#888"/>
+<text x="125.0" y="755" font-size="20" font-weight="700" text-anchor="middle" fill="#000">ID</text>
+<text x="344.5" y="755" font-size="20" font-weight="700" text-anchor="middle" fill="#000">Name</text>
+<path d="M235.0 733V763" stroke="#ddd"/>
+<text x="564.0" y="755" font-size="20" font-weight="700" text-anchor="middle" fill="#000">Datetime</text>
+<path d="M454.5 733V763" stroke="#ddd"/>
+<text x="783.5" y="755" font-size="20" font-weight="700" text-anchor="middle" fill="#000">Face</text>
+<path d="M674.0 733V763" stroke="#ddd"/>
+<text x="1003.0" y="755" font-size="20" font-weight="700" text-anchor="middle" fill="#000">Method</text>
+<path d="M893.5 733V763" stroke="#ddd"/>
+<rect x="15" y="764" width="1098" height="25" fill="#0078d7"/>
+<text x="21" y="783" font-size="19.500" fill="#fff">9</text>
+<text x="241" y="783" font-size="19.500" fill="#fff">Alex</text>
+<text x="461" y="783" font-size="19.500" fill="#fff">2023-07-16 17:20:00</text>
+<text x="898" y="783" font-size="19.500" fill="#fff">face</text>
+<text x="680" y="783" font-size="19.500" fill="#fff" clip-path="url(#f)">/home/pi/data/Alex/Alex.jpg</text>
+<text x="21" y="808" font-size="19.500" fill="#111">8</text>
+<text x="241" y="808" font-size="19.500" fill="#111">Sam</text>
+<text x="461" y="808" font-size="19.500" fill="#111">2023-07-16 16:45:00</text>
+<text x="898" y="808" font-size="19.500" fill="#111">face</text>
+<text x="680" y="808" font-size="19.500" fill="#111" clip-path="url(#f)">/home/pi/data/Sam/Sam.jpg</text>
+<text x="21" y="833" font-size="19.500" fill="#111">7</text>
+<text x="241" y="833" font-size="19.500" fill="#111">Sam</text>
+<text x="461" y="833" font-size="19.500" fill="#111">2023-07-16 15:30:00</text>
+<text x="898" y="833" font-size="19.500" fill="#111">RFID</text>
+<text x="680" y="833" font-size="19.500" fill="#111" clip-path="url(#f)">null</text>
+<text x="21" y="858" font-size="19.500" fill="#111">6</text>
+<text x="241" y="858" font-size="19.500" fill="#111">Alex</text>
+<text x="461" y="858" font-size="19.500" fill="#111">2023-07-16 14:10:00</text>
+<text x="898" y="858" font-size="19.500" fill="#111">RFID</text>
+<text x="680" y="858" font-size="19.500" fill="#111" clip-path="url(#f)">null</text>
+<text x="21" y="883" font-size="19.500" fill="#111">5</text>
+<text x="241" y="883" font-size="19.500" fill="#111">Alex</text>
+<text x="461" y="883" font-size="19.500" fill="#111">2023-07-16 12:05:00</text>
+<text x="898" y="883" font-size="19.500" fill="#111">face</text>
+<text x="680" y="883" font-size="19.500" fill="#111" clip-path="url(#f)">/home/pi/data/Alex/Alex.jpg</text>
+<text x="21" y="908" font-size="19.500" fill="#111">4</text>
+<text x="241" y="908" font-size="19.500" fill="#111">Sam</text>
+<text x="461" y="908" font-size="19.500" fill="#111">2023-07-16 11:40:00</text>
+<text x="898" y="908" font-size="19.500" fill="#111">face</text>
+<text x="680" y="908" font-size="19.500" fill="#111" clip-path="url(#f)">/home/pi/data/Sam/Sam.jpg</text>
+<text x="21" y="933" font-size="19.500" fill="#111">3</text>
+<text x="241" y="933" font-size="19.500" fill="#111">Alex</text>
+<text x="461" y="933" font-size="19.500" fill="#111">2023-07-16 10:15:00</text>
+<text x="898" y="933" font-size="19.500" fill="#111">face</text>
+<text x="680" y="933" font-size="19.500" fill="#111" clip-path="url(#f)">/home/pi/data/Alex/Alex.jpg</text>
+<text x="21" y="958" font-size="19.500" fill="#111">2</text>
+<text x="241" y="958" font-size="19.500" fill="#111">Sam</text>
+<text x="461" y="958" font-size="19.500" fill="#111">2023-07-16 09:30:00</text>
+<text x="898" y="958" font-size="19.500" fill="#111">RFID</text>
+<text x="680" y="958" font-size="19.500" fill="#111" clip-path="url(#f)">null</text>
+<text x="21" y="983" font-size="19.500" fill="#111">1</text>
+<text x="241" y="983" font-size="19.500" fill="#111">Alex</text>
+<text x="461" y="983" font-size="19.500" fill="#111">2023-07-16 09:00:00</text>
+<text x="898" y="983" font-size="19.500" fill="#111">face</text>
+<text x="680" y="983" font-size="19.500" fill="#111" clip-path="url(#f)">/home/pi/data/Alex/Alex.jpg</text>
+</g><rect x=".5" y=".5" width="1126" height="1009" rx="10" fill="none" stroke="#bbb"/></svg>

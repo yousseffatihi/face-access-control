@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 960" width="1560" height="960" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" role="img"><title>Face Access Control network architecture</title><defs>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.500" markerHeight="5.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.500" markerHeight="5.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.500" markerHeight="5.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c81e1e"/></marker>
+<marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.500" markerHeight="5.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a16207"/></marker>
+<filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity=".12"/></filter></defs>
+<rect width="1560" height="960" rx="14" fill="#fff"/>
+<text x="30" y="48" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start">Face Access Control</text>
+<text x="30" y="74" font-size="16" fill="#526077" font-weight="400" text-anchor="start">Network architecture</text>
+<rect x="340" y="158" width="1190" height="692" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="30" y="226" font-size="16" fill="#526077" font-weight="700" text-anchor="start">At the door</text>
+<polyline points="196,292 388,292" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" marker-end="url(#k)"/>
+<rect x="214.0" y="262" width="104.0" height="25" rx="5" fill="#fff"/>
+<text x="266" y="280" font-size="14" fill="#334155" font-weight="600" text-anchor="middle">Capture face</text>
+<polyline points="390,322 198,322" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="221.5" y="328" width="89.0" height="25" rx="5" fill="#fff"/>
+<text x="266" y="346" font-size="14" fill="#15803d" font-weight="600" text-anchor="middle">Recognized</text>
+<polyline points="196,412 388,412" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" marker-end="url(#k)"/>
+<rect x="214.0" y="382" width="104.0" height="25" rx="5" fill="#fff"/>
+<text x="266" y="400" font-size="14" fill="#334155" font-weight="600" text-anchor="middle">Capture face</text>
+<polyline points="390,442 198,442" fill="none" stroke="#c81e1e" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<rect x="232.75" y="448" width="66.5" height="25" rx="5" fill="#fff"/>
+<text x="266" y="466" font-size="14" fill="#c81e1e" font-weight="600" text-anchor="middle">Unknown</text>
+<polyline points="670,370 728,370" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" marker-end="url(#k)"/>
+<polyline points="830,294 830,128" fill="none" stroke="#c81e1e" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<polyline points="830,220 1335,220 1335,278" fill="none" stroke="#c81e1e" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<rect x="859.25" y="130" width="231.5" height="25" rx="5" fill="#fff"/>
+<text x="975" y="148" font-size="14" fill="#c81e1e" font-weight="600" text-anchor="middle">Send email alert with picture</text>
+<rect x="958.0" y="207" width="224.0" height="25" rx="5" fill="#f8fafc"/>
+<text x="1070" y="225" font-size="14" fill="#c81e1e" font-weight="600" text-anchor="middle">Log the unidentified attempt</text>
+<polyline points="932,370 1188,370" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="963.0" y="357" width="194.0" height="25" rx="5" fill="#f8fafc"/>
+<text x="1060" y="375" font-size="14" fill="#15803d" font-weight="600" text-anchor="middle">Log the identified entry</text>
+<polyline points="830,446 830,598" fill="none" stroke="#15803d" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="748.0" y="502" width="164.0" height="25" rx="5" fill="#f8fafc"/>
+<text x="830" y="520" font-size="14" fill="#15803d" font-weight="600" text-anchor="middle">Open door: GET /open</text>
+<polyline points="970,655 1270,655 1270,464" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" marker-end="url(#k)"/>
+<rect x="1026.75" y="642" width="186.5" height="25" rx="5" fill="#f8fafc"/>
+<text x="1120" y="660" font-size="14" fill="#334155" font-weight="600" text-anchor="middle">Check card, log attempt</text>
+<polyline points="1062,742 972,742" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" marker-end="url(#k)"/>
+<polyline points="530,464 530,598" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" marker-end="url(#y)" marker-start="url(#y)"/>
+<rect x="463.0" y="518" width="134.0" height="25" rx="5" fill="#f8fafc"/>
+<text x="530" y="536" font-size="14" fill="#a16207" font-weight="600" text-anchor="middle">Sync faces (FTP)</text>
+<polyline points="530,784 530,820 1400,820 1400,464" fill="none" stroke="#a16207" stroke-width="3" stroke-linejoin="round" marker-end="url(#y)" marker-start="url(#y)"/>
+<rect x="861.75" y="807" width="216.5" height="25" rx="5" fill="#f8fafc"/>
+<text x="970" y="825" font-size="14" fill="#a16207" font-weight="600" text-anchor="middle">Sync access logs (HTTP API)</text>
+<rect x="30" y="262" width="160" height="92" rx="12" fill="#fff" stroke="#15803d" stroke-width="2" />
+<g fill="#15803d"><circle cx="64" cy="296" r="12"/><path d="M42 332a22 20 0 0 1 44 0z"/></g>
+<text x="98" y="304" font-size="16" fill="#15803d" font-weight="700" text-anchor="start">Known</text>
+<text x="98" y="324" font-size="14" fill="#526077" font-weight="400" text-anchor="start">face</text>
+<rect x="30" y="382" width="160" height="92" rx="12" fill="#fff" stroke="#c81e1e" stroke-width="2" />
+<g fill="#c81e1e"><circle cx="64" cy="416" r="12"/><path d="M42 452a22 20 0 0 1 44 0z"/></g>
+<text x="98" y="424" font-size="16" fill="#c81e1e" font-weight="700" text-anchor="start">Unknown</text>
+<text x="98" y="444" font-size="14" fill="#526077" font-weight="400" text-anchor="start">face</text>
+<rect x="690" y="30" width="280" height="94" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" filter="url(#s)"/>
+<circle cx="732" cy="77" r="28" fill="#fdecec"/><g transform="translate(732,77)" fill="none" stroke="#c81e1e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-13" width="36" height="26" rx="3"/><path d="M-17-11L0 3l17-14"/></g>
+<text x="772" y="72" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Owner&#x27;s Gmail</text>
+<text x="772" y="94" font-size="14" fill="#526077" font-weight="400" text-anchor="start">Internet</text>
+<circle cx="390" cy="206" r="28" fill="#eaf1fe"/><g transform="translate(390,206)" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="1" width="34" height="13" rx="3"/><path d="M-10 1v-16M10 1v-16M-9 8h.1M-2 8h.1M5 8h.1"/></g>
+<text x="430" y="200" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Wi-Fi router</text>
+<text x="430" y="221" font-size="14" fill="#526077" font-weight="400" text-anchor="start">192.168.43.1/24, connects all devices</text>
+<rect x="390" y="280" width="280" height="180" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" filter="url(#s)"/>
+<circle cx="432" cy="324" r="28" fill="#eaf1fe"/><g transform="translate(432,324)" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-11" width="34" height="24" rx="4"/><path d="M-7-11l3-5h8l3 5"/><circle cy="1" r="7"/></g>
+<text x="472" y="319" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Camera node</text>
+<text x="472" y="340" font-size="14" fill="#526077" font-weight="400" text-anchor="start">Raspberry Pi 4</text>
+<text x="408" y="377" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">Pi Camera V2</text>
+<text x="408" y="398" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">Python, face_recognition</text>
+<rect x="408" y="418" width="166" height="28" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" />
+<g transform="translate(427,433) scale(1)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M-10-5a14 14 0 0 1 20 0M-6-0.5a8.5 8.5 0 0 1 12 0"/><circle cy="4.5" r="1.4" fill="#fff"/></g>
+<text x="447" y="437" font-size="14" fill="#fff" font-weight="700" text-anchor="start">192.168.43.43/24</text>
+<path d="M830 296L930 370L830 444L730 370Z" fill="#fff" stroke="#0f172a" stroke-width="2.5" filter="url(#s)"/>
+<text x="830" y="367" font-size="15" fill="#0f172a" font-weight="700" text-anchor="middle">Face</text>
+<text x="830" y="386" font-size="15" fill="#0f172a" font-weight="700" text-anchor="middle">known?</text>
+<rect x="1190" y="280" width="290" height="180" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" filter="url(#s)"/>
+<circle cx="1232" cy="324" r="28" fill="#eaf1fe"/><g transform="translate(1232,324)" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-16" width="32" height="13" rx="3"/><rect x="-16" y="3" width="32" height="13" rx="3"/><path d="M-10-9.500h.1M-10 9.500h.1M0-9.500h10M0 9.500h10"/></g>
+<text x="1272" y="319" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Server</text>
+<text x="1272" y="340" font-size="14" fill="#526077" font-weight="400" text-anchor="start">Raspberry Pi 4</text>
+<text x="1208" y="377" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">Lumen API (port 8000)</text>
+<text x="1208" y="398" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">MySQL database</text>
+<rect x="1208" y="418" width="166" height="28" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" />
+<g transform="translate(1227,433) scale(1)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M-10-5a14 14 0 0 1 20 0M-6-0.5a8.5 8.5 0 0 1 12 0"/><circle cy="4.5" r="1.4" fill="#fff"/></g>
+<text x="1247" y="437" font-size="14" fill="#fff" font-weight="700" text-anchor="start">192.168.43.245/24</text>
+<rect x="390" y="600" width="280" height="180" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" filter="url(#s)"/>
+<circle cx="432" cy="644" r="28" fill="#eaf1fe"/><g transform="translate(432,644)" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-14" y="-13" width="28" height="19" rx="2"/><path d="M-19 12h38"/></g>
+<text x="472" y="639" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Owner&#x27;s laptop</text>
+<text x="472" y="660" font-size="14" fill="#526077" font-weight="400" text-anchor="start">Administration app</text>
+<text x="408" y="697" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">Add people, search the logs</text>
+<text x="408" y="718" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">Python, Tkinter</text>
+<rect x="408" y="738" width="166" height="28" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" />
+<g transform="translate(427,753) scale(1)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M-10-5a14 14 0 0 1 20 0M-6-0.5a8.5 8.5 0 0 1 12 0"/><circle cy="4.5" r="1.4" fill="#fff"/></g>
+<text x="447" y="757" font-size="14" fill="#fff" font-weight="700" text-anchor="start">192.168.43.2/24</text>
+<rect x="690" y="600" width="280" height="180" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" filter="url(#s)"/>
+<circle cx="732" cy="644" r="28" fill="#eaf1fe"/><g transform="translate(732,644)" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-11" width="22" height="22" rx="3"/><path d="M-5-11v-6M5-11v-6M-5 11v6M5 11v6M-11-5h-6M-11 5h-6M11-5h6M11 5h6"/></g>
+<text x="772" y="639" font-size="18" fill="#0f172a" font-weight="700" text-anchor="start">Door controller</text>
+<text x="772" y="660" font-size="14" fill="#526077" font-weight="400" text-anchor="start">ESP8266 (NodeMCU)</text>
+<text x="708" y="697" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">RC522 RFID reader</text>
+<text x="708" y="718" font-size="14" fill="#0f172a" font-weight="400" text-anchor="start">SG90 servo motor</text>
+<rect x="708" y="738" width="166" height="28" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" />
+<g transform="translate(727,753) scale(1)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M-10-5a14 14 0 0 1 20 0M-6-0.5a8.5 8.5 0 0 1 12 0"/><circle cy="4.5" r="1.4" fill="#fff"/></g>
+<text x="747" y="757" font-size="14" fill="#fff" font-weight="700" text-anchor="start">192.168.43.209/24</text>
+<rect x="1064" y="700" width="170" height="84" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5" />
+<circle cx="1102" cy="742" r="28" fill="#eef2f7"/><g transform="translate(1102,742)" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-11" width="34" height="23" rx="3"/><path d="M-10 5h9M5-4a6 6 0 0 1 0 9M9-6a10 10 0 0 1 0 13"/></g>
+<text x="1138" y="738" font-size="16" fill="#0f172a" font-weight="700" text-anchor="start">RFID card</text>
+<text x="1138" y="758" font-size="13" fill="#526077" font-weight="400" text-anchor="start">tap to open</text>
+<path d="M30 905h44" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<text x="86" y="910" font-size="15" fill="#0f172a" font-weight="400" text-anchor="start">Known face</text>
+<path d="M210 905h44" stroke="#c81e1e" stroke-width="4" stroke-linecap="round"/>
+<text x="266" y="910" font-size="15" fill="#0f172a" font-weight="400" text-anchor="start">Unknown face</text>
+<path d="M406 905h44" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>
+<text x="462" y="910" font-size="15" fill="#0f172a" font-weight="400" text-anchor="start">Synchronization</text>
+<path d="M626 905h44" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<text x="682" y="910" font-size="15" fill="#0f172a" font-weight="400" text-anchor="start">Capture and card check</text>
+<rect x="902" y="894" width="44" height="22" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="958" y="910" font-size="15" fill="#0f172a" font-weight="400" text-anchor="start">Local Wi-Fi network, 192.168.43.0/24</text>
+</svg>

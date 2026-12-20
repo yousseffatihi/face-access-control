@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" role="img"><title>Door controller wiring</title><defs><filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity=".2"/></filter></defs>
+<rect x="0" y="0" width="1400" height="800" rx="14" fill="#fff" stroke="none" stroke-width="0" />
+<text x="40" y="52" font-size="28" fill="#0f172a" font-weight="700" text-anchor="start">Door controller wiring</text>
+<text x="40" y="80" font-size="17" fill="#526077" font-weight="400" text-anchor="start">ESP8266 (NodeMCU V3), RC522 RFID reader and SG90 servo</text>
+<rect x="40" y="150" width="330" height="506" rx="16" fill="#1559b7" stroke="#0d3f86" stroke-width="2" filter="url(#s)"/>
+<circle cx="64" cy="174" r="11" fill="#fff" stroke="#0d3f86" stroke-width="2"/>
+<circle cx="64" cy="632" r="11" fill="#fff" stroke="#0d3f86" stroke-width="2"/>
+<text x="90" y="186" font-size="24" fill="#fff" font-weight="700" text-anchor="start">RC522</text>
+<text x="90" y="209" font-size="16" fill="#dbeafe" font-weight="400" text-anchor="start">RFID reader</text>
+<g fill="none" stroke="#cfe2ff" stroke-width="3"><rect x="66" y="244" width="166" height="196" rx="24"/><rect x="77" y="255" width="144" height="174" rx="20"/><rect x="88" y="266" width="122" height="152" rx="16"/><rect x="99" y="277" width="100" height="130" rx="12"/></g>
+<g transform="translate(149,342)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M-8-12a16 16 0 0 1 0 24M2-20a27 27 0 0 1 0 40"/><circle cx="-18" r="3" fill="#fff"/></g>
+<rect x="114" y="492" width="66" height="66" rx="5" fill="#111827" stroke="none" stroke-width="0" />
+<text x="147" y="530" font-size="12" fill="#e5e7eb" font-weight="600" text-anchor="middle">MFRC522</text>
+<path d="M122.0 484v8M122.0 558v8M106 500.0h8M180 500.0h8" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M134.5 484v8M134.5 558v8M106 512.5h8M180 512.5h8" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M147.0 484v8M147.0 558v8M106 525.0h8M180 525.0h8" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M159.5 484v8M159.5 558v8M106 537.5h8M180 537.5h8" stroke="#cbd5e1" stroke-width="3"/>
+<path d="M172.0 484v8M172.0 558v8M106 550.0h8M180 550.0h8" stroke="#cbd5e1" stroke-width="3"/>
+<rect x="74" y="586" width="64" height="26" rx="13" fill="#d1d5db" stroke="#6b7280" stroke-width="2" />
+<rect x="600" y="150" width="330" height="506" rx="16" fill="#1e2f6b" stroke="#111c45" stroke-width="2" filter="url(#s)"/>
+<rect x="700" y="166" width="130" height="44" rx="4" fill="#111827" stroke="none" stroke-width="0" />
+<path d="M712 200v-22h16v22h16v-22h16v22h16v-22h16v22h16v-22h10" fill="none" stroke="#f4d58a" stroke-width="4"/>
+<rect x="700" y="210" width="130" height="112" rx="5" fill="#c3cad4" stroke="#8b95a3" stroke-width="2" />
+<text x="765" y="254" font-size="19" fill="#0f172a" font-weight="700" text-anchor="middle">ESP8266</text>
+<text x="765" y="278" font-size="16" fill="#334155" font-weight="600" text-anchor="middle">Wi-Fi</text>
+<text x="765" y="392" font-size="21" fill="#fff" font-weight="700" text-anchor="middle">NodeMCU V3</text>
+<text x="765" y="418" font-size="15" fill="#c7d2fe" font-weight="400" text-anchor="middle">Door controller</text>
+<rect x="735" y="456" width="60" height="54" rx="4" fill="#111827" stroke="none" stroke-width="0" />
+<rect x="672" y="566" width="32" height="32" rx="5" fill="#d1d5db" stroke="none" stroke-width="0" />
+<circle cx="688" cy="582" r="8" fill="#374151"/>
+<text x="688" y="618" font-size="13" fill="#c7d2fe" font-weight="400" text-anchor="middle">RST</text>
+<rect x="826" y="566" width="32" height="32" rx="5" fill="#d1d5db" stroke="none" stroke-width="0" />
+<circle cx="842" cy="582" r="8" fill="#374151"/>
+<text x="842" y="618" font-size="13" fill="#c7d2fe" font-weight="400" text-anchor="middle">FLASH</text>
+<rect x="734" y="622" width="62" height="42" rx="5" fill="#d1d5db" stroke="#6b7280" stroke-width="2" />
+<text x="765" y="686" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">USB</text>
+<text x="336" y="206" font-size="17" fill="#fff" font-weight="700" text-anchor="end">3.3V</text>
+<path d="M354 200H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 200H616" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="200" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="200" r="3" fill="#3b2a07"/>
+<text x="634" y="206" font-size="17" fill="#fff" font-weight="700" text-anchor="start">3V3</text>
+<circle cx="354" cy="200" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="200" r="3" fill="#3b2a07"/>
+<text x="485" y="189" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">Power 3.3 V</text>
+<text x="336" y="264" font-size="17" fill="#fff" font-weight="700" text-anchor="end">RST</text>
+<path d="M354 258H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 258H616" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="258" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="258" r="3" fill="#3b2a07"/>
+<text x="634" y="264" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D1</text>
+<circle cx="354" cy="258" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="258" r="3" fill="#3b2a07"/>
+<text x="485" y="247" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO5</text>
+<text x="336" y="322" font-size="17" fill="#fff" font-weight="700" text-anchor="end">GND</text>
+<path d="M354 316H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 316H616" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="316" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="316" r="3" fill="#3b2a07"/>
+<text x="634" y="322" font-size="17" fill="#fff" font-weight="700" text-anchor="start">GND</text>
+<circle cx="354" cy="316" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="316" r="3" fill="#3b2a07"/>
+<text x="485" y="305" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">Ground</text>
+<text x="336" y="380" font-size="17" fill="#fff" font-weight="700" text-anchor="end">IRQ</text>
+<path d="M366 374H404M398 367l14 14M412 367l-14 14" stroke="#64748b" stroke-width="2.5" fill="none"/>
+<circle cx="354" cy="374" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="374" r="3" fill="#3b2a07"/>
+<text x="424" y="380" font-size="15" fill="#526077" font-weight="600" text-anchor="start">not connected</text>
+<text x="336" y="438" font-size="17" fill="#fff" font-weight="700" text-anchor="end">MISO</text>
+<path d="M354 432H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 432H616" stroke="#9333ea" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="432" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="432" r="3" fill="#3b2a07"/>
+<text x="634" y="438" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D6</text>
+<circle cx="354" cy="432" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="432" r="3" fill="#3b2a07"/>
+<text x="485" y="421" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO12</text>
+<text x="336" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="end">MOSI</text>
+<path d="M354 490H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 490H616" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="490" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="490" r="3" fill="#3b2a07"/>
+<text x="634" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D7</text>
+<circle cx="354" cy="490" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="490" r="3" fill="#3b2a07"/>
+<text x="485" y="479" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO13</text>
+<text x="336" y="554" font-size="17" fill="#fff" font-weight="700" text-anchor="end">SCK</text>
+<path d="M354 548H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 548H616" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="548" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="548" r="3" fill="#3b2a07"/>
+<text x="634" y="554" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D5</text>
+<circle cx="354" cy="548" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="548" r="3" fill="#3b2a07"/>
+<text x="485" y="537" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO14</text>
+<text x="336" y="612" font-size="17" fill="#fff" font-weight="700" text-anchor="end">SDA</text>
+<path d="M354 606H616" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M354 606H616" stroke="#9ca3af" stroke-width="5" stroke-linecap="round"/>
+<circle cx="616" cy="606" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="616" cy="606" r="3" fill="#3b2a07"/>
+<text x="634" y="612" font-size="17" fill="#fff" font-weight="700" text-anchor="start">D2</text>
+<circle cx="354" cy="606" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="354" cy="606" r="3" fill="#3b2a07"/>
+<text x="485" y="595" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO4, chip select</text>
+<path d="M914 346H1110" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M914 346H1110" stroke="#facc15" stroke-width="5" stroke-linecap="round"/>
+<circle cx="914" cy="346" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="914" cy="346" r="3" fill="#3b2a07"/>
+<text x="896" y="352" font-size="17" fill="#fff" font-weight="700" text-anchor="end">D4</text>
+<text x="1012" y="335" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">GPIO2</text>
+<path d="M914 404H1110" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M914 404H1110" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<circle cx="914" cy="404" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="914" cy="404" r="3" fill="#3b2a07"/>
+<text x="896" y="410" font-size="17" fill="#fff" font-weight="700" text-anchor="end">3V3</text>
+<text x="1012" y="393" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">Power 3.3 V</text>
+<path d="M914 462H1110" stroke="#475569" stroke-width="7.500" stroke-linecap="round"/><path d="M914 462H1110" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+<circle cx="914" cy="462" r="8" fill="#f4d58a" stroke="#8a6414" stroke-width="2"/><circle cx="914" cy="462" r="3" fill="#3b2a07"/>
+<text x="896" y="468" font-size="17" fill="#fff" font-weight="700" text-anchor="end">GND</text>
+<text x="1012" y="451" font-size="15" fill="#526077" font-weight="600" text-anchor="middle">Ground</text>
+<rect x="1096" y="322" width="40" height="164" rx="5" fill="#1f2937" stroke="none" stroke-width="0" />
+<rect x="1122" y="380" width="28" height="48" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<rect x="1194" y="268" width="92" height="34" rx="4" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<rect x="1194" y="506" width="92" height="34" rx="4" fill="#1d4ed8" stroke="none" stroke-width="0" />
+<circle cx="1240" cy="284" r="6" fill="#fff"/><circle cx="1240" cy="524" r="6" fill="#fff"/>
+<rect x="1150" y="296" width="210" height="216" rx="12" fill="#2563eb" stroke="#1e40af" stroke-width="2" filter="url(#s)"/>
+<circle cx="1255" cy="366" r="38" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/><path d="M1243 366l5-92a7 7 0 0 1 14 0l5 92z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><circle cx="1255" cy="366" r="15" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><circle cx="1255" cy="366" r="4" fill="#64748b"/>
+<rect x="1172" y="424" width="166" height="68" rx="5" fill="#111827" stroke="none" stroke-width="0" />
+<text x="1255" y="454" font-size="21" fill="#fde68a" font-weight="700" text-anchor="middle">SG90</text>
+<text x="1255" y="478" font-size="15" fill="#e5e7eb" font-weight="400" text-anchor="middle">Servo motor</text>
+<rect x="990" y="150" width="370" height="76" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<g transform="translate(1026,190)" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"><path d="M-17-8a24 24 0 0 1 34 0M-9 0a13 13 0 0 1 18 0"/><circle cy="8" r="2" fill="#2563eb"/></g>
+<text x="1064" y="182" font-size="19" fill="#0f172a" font-weight="700" text-anchor="start">192.168.43.209/24</text>
+<text x="1064" y="207" font-size="16" fill="#526077" font-weight="400" text-anchor="start">Web server: /open and /close</text>
+<path d="M930 188H990" stroke="#2563eb" stroke-width="2.500" stroke-dasharray="5 6"/>
+<path d="M40 716H1360" stroke="#e2e8f0" stroke-width="2"/>
+<text x="40" y="748" font-size="16" fill="#526077" font-weight="400" text-anchor="start">Schematic view: pins are grouped for clarity, so follow the names, not their position on the board.</text>
+<text x="40" y="773" font-size="16" fill="#526077" font-weight="400" text-anchor="start">The reader and the servo share the same 3V3 and GND pins. Wire colours match the 2023 diagram.</text>
+</svg>

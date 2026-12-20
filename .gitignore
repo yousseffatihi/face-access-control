@@ -1,0 +1,6 @@
+.env
+/server/vendor/
+__pycache__/
+
+# Photos of real people
+data/
