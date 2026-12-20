@@ -4,7 +4,7 @@ A door that opens when it recognizes your face or your RFID card. Built with two
 
 ![The prototype: an RC522 card reader, an ESP8266 on a breadboard and an SG90 servo](docs/images/prototype.jpg)
 
-**Marouan Baaziz** and **Youssef Fatihi** built this in 2023 for the Master 2IA (Computer Science and Artificial Intelligence) at Université Ibn Tofaïl, supervised by **Abdesslam Ait Madi**.
+**[Marouan Baaziz](https://github.com/MarouanZiz)** and **[Youssef Fatihi](https://github.com/yousseffatihi)** built this in 2023 for the Master 2IA (Computer Science and Artificial Intelligence) at Université Ibn Tofaïl, supervised by **Abdesslam Ait Madi**.
 
 ## Demo
 
